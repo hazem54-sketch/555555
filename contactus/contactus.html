@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us</title>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/sweetalert/2.1.2/sweetalert.min.js"
+        integrity="sha512-AA1Bzp5Q0K1KanKKmvN/4d3IRKVlv9PYgwFPvm32nPO6QS8yH1HO7LbgB1pgiOxPtfeg5zEn2ba64MUcqJx6CA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link rel="stylesheet" href="./contactus.css">
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <header>
+       <nav class="navbar">
+           <a href="../home/index.html" class="logo">POWERFIT</a>
+            <div class="nav-links">
+                <a href="../Membership/Membership.html">Membership</a>
+                <a href="../strack/Fitnesstrack.html">Tarck Progress</a>
+                <a href="../about/about.html">About Us</a>
+                <a href="../dashBoard/dashBoard.html">Dashboard</a>
+                <a href="../reviews/reviews.html">Reviews</a>
+                <a href="../contactus/contactus.html">Contact Us</a>
+            </div>
+        </nav>
+
+    </header>
+    <div class="contact-container">
+        <div class="contact-card">
+            <h2>CONTACT US</h2>
+
+            <form id="contactForm">
+                <input type="text" placeholder="Name" required>
+                <input type="text" placeholder="Subject" required>
+                <input type="tel" pattern="[0-9]+" placeholder="Phone" required >
+                <input type="email" placeholder="Email" required>
+
+                <textarea placeholder="Message" rows="4"></textarea>
+
+                <button onclick="testing()" type="submit">SUBMIT </button>
+            </form>
+
+        </div>
+    </div>
+    <!-- Footer -->
+    <!-- <footer id="myFooter" class="footer">
+       
+    </footer> -->
+    <script src="./contactus.js"></script>
+</body>
+
+</html>

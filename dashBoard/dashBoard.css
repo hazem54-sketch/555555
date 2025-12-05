@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    position: relative;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 48px;
+    background-color: black;
+}
+
+.logo {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ea580c;
+}
+
+a {
+  text-decoration: none;
+  color: #fff;
+}
+.profile-container {
+    width: 90%;
+    margin: 30px auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.profile-column {
+    width: 50%;
+}
+
+.field {
+    border-bottom: 1px solid #dcdcdc;
+    padding: 10px 0;
+}
+
+.field h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0A2342;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.field .value {
+    display: block;
+    font-size: 17px;
+    margin-top: 5px;
+    color: #444;
+}
+
+.edit-icon {
+    font-size: 16px;
+    color: #0A2342;
+    margin-left: 5px;
+    text-decoration: none;
+    cursor: pointer;
+}

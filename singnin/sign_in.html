@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section>
+        <div id="allDiv">
+
+          
+
+
+        
+            <div id="leftd">
+                <div class="swiper mySwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide"></div>
+                        <div class="swiper-slide">Slide 2</div>
+                        <div class="swiper-slide">Slide 3</div>
+
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div id="rightd">
+                <h1> SIGN IN </h1>
+
+                <form id="loginForm">
+
+                    <label for="email"> EMAIL</label>
+                    <div class="input">
+                        <input id="email" type="email" placeholder="you@example.com" required>
+                    </div>
+
+                    <label for="password"> PASSWORD </label>
+                    <div class="input">
+                        <input id="password" type="password" placeholder="••••••••" minlength="5" required >
+                        <button type="button" id="togglePwd">👁️</button>
+                    </div>
+
+                    <a href="../contactus/contactus.html"><button type="submit" class="btn"> SIGN IN</button></a>
+                    <p class="signup-text">Don't have an account? <a href="../signup/./sign_up.html" class="signup-link">Sign Up</a></p>
+
+
+
+                </form>
+            </div>
+
+        </div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            effect: "cards",
+            grabCursor: true,
+        });
+    </script>
+</body>
+
+</html>
